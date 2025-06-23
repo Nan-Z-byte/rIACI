@@ -1,11 +1,21 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this package, please cite it as below."
+title: "rIACI: An R Package for the Iberian Actuarial Climate Index"
+version: "1.0.0"
+doi: "10.5281/zenodo.xxxxxx"
 authors:
-- family-names: "Zhou"
-  given-names: "Nan"
-  orcid: "https://orcid.org/0000-0000-0000-0000"
-title: "rIACI"
-version: 1.0.0
-doi: 10.5281/zenodo.1234
-date-released: 2025-06-23
+  - family-names: "Nan"
+    given-names: "Z."
+    affiliation: "Complutense Universuty of Madrid"
+    orcid: "https://orcid.org/0009-0002-5166-6753" 
+date-released: "2025-06-23"
 url: "https://github.com/Nan-Z-byte/rIACI"
+abstract: |
+  rIACI is an R package designed to calculate the Iberian Actuarial Climate Index (IACI). It integrates multiple standardized climate indices, including temperature, precipitation, wind power, and sea level data, to support climate change analysis and regional risk assessment, particularly for actuarial and insurance-related applications.
+
+keywords:
+  - Climate Index
+  - Actuarial Science
+  - Risk Assessment
+  - Iberian Peninsula
+  - R Package
